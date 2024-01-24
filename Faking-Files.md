@@ -46,6 +46,9 @@ public class NoAttrInteropClass : IMyClass
 ```
 
 # JsonFaker
+
+Json file faking takes in a type of `<T>` and `Fun<T>` that will create the fake data that will be output to the json.
+
 ```csharp
 new JsonFaker()
     .AddField<KeyValuePair<string, object>>(() => CreateNameNode("name", Faker.Name.First))
