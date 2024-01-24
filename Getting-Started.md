@@ -1,4 +1,4 @@
-Faker.NET was created as a port of [faker.js](https://fakerjs.dev/) to the .NET environment. Able to be used in C#, F#, and PowerShell. 
+Faker.NET was created as a port of [faker.js](https://fakerjs.dev/) to the .NET environment. It is available for use in C#, F#, and PowerShell. 
 
 Faker.NET has a main entry point under the static `Faker` class. Inside of this class you control what type of fake data will be created on the fly.
 The static `Faker` class uses the `IFakerInstance` under the hood. This can be overridden with pre-defined locales to include:
