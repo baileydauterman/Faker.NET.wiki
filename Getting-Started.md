@@ -1,6 +1,7 @@
-Faker.NET was created as a port of [faker.js](https://fakerjs.dev/) to the .NET environment. It is available for use in C#, F#, and PowerShell. 
+Faker.NET was created as a port of [faker.js](https://fakerjs.dev/) to the .NET environment. It is available for use in C#, F#, and PowerShell. Faker.NET has a main entry point under the static `Faker` class. 
 
-Faker.NET has a main entry point under the static `Faker` class. Inside of this class you control what type of fake data will be created on the fly.
+# SetLocale
+Inside of the static `Faker` class you control what type of fake data will be created on the fly.
 The static `Faker` class uses the `IFakerInstance` under the hood. This can be overridden with pre-defined locales to include:
 
 ```csharp
@@ -18,23 +19,12 @@ or you can create your own custom `IFakerInstance` by extending the `IFakerInsta
 
 To change the static `Faker` instance to a supported locale - simply call `Faker.SetLocale(SupportedFakerLocales.German)` (or any other available `SupportedFakerLocale`.
 
-The `IFakerInstance` has 6 properties that make up the fake data generation:
+# SetSeed
+
+On top of allowing the modularity of locales faker also allows for setting a seed on the randomizer. This allows for deterministic creation of fake data. (Extremely useful for unit testing).
 
 ```csharp
-public interface IFakerInstance
-{
-    IFakerComputer Computer { get; }
+using Faker.NET;
 
-    IFakerName Name { get; }
-
-    IFakerLocation Location { get; }
-
-    IFakerLorem Lorem { get; }
-
-    IFakerUser User { get; }
-
-    IFakerPhoneNumber PhoneNumber { get; }
-
-    CultureInfo Culture { get; }
-}
+Faker.SetSeed(12345);
 ```
