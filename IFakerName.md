@@ -27,7 +27,7 @@ After setting your static `Faker` instance to the locale that you want - you can
 ```csharp
 using Faker.NET
 
-Faker.SetLocale(FakerLocale.English);
+Faker.SetInstance(FakerLocale.English);
 Faker.SetSeed(123456789);
 
 Faker.Name.First;
