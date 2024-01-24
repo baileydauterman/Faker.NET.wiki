@@ -9,7 +9,7 @@ Inside of the static `Faker` class you control what type of fake data will be cr
 The static `Faker` class uses the `IFakerInstance` under the hood. This can be overridden with pre-defined locales to include:
 
 ```csharp
-    public enum SupportedFakerLocales
+    public enum FakerLocale
     {
         English,
         Arabic,
@@ -21,7 +21,7 @@ The static `Faker` class uses the `IFakerInstance` under the hood. This can be o
 ```
 or you can create your own custom `IFakerInstance` by extending the `IFakerInstance` interface found under `Faker.NET.Interfaces`.
 
-To change the static `Faker` instance to a supported locale - simply call `Faker.SetLocale(SupportedFakerLocales.German)` (or any other available `SupportedFakerLocale`.
+To change the static `Faker` instance to a supported locale - simply call `Faker.SetLocale(FakerLocale.German)` (or any other available `FakerLocale`).
 
 ## SetSeed
 
@@ -40,8 +40,8 @@ Using the `FakerLocaleFactory` you can specify a locale and receive an instance 
 ```csharp
 using Faker.NET;
 
-var enInstance = FakerLocaleFactory.Create(SupportedFakerLocale.English);
-var ruInstance = FakerLocaleFactory.Create(SupportedFakerLocale.Russian);
+var enInstance = FakerLocaleFactory.Create(FakerLocale.English);
+var ruInstance = FakerLocaleFactory.Create(FakerLocale.Russian);
 
 enInstance.Name.First;
 ruInstance.Name.First;
