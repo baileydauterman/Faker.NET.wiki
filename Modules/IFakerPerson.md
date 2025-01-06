@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common.Person;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -19,3 +21,5 @@ public interface IFakerPerson
     public string Suffix();
     public string ZodiacSign();
 }
+
+```

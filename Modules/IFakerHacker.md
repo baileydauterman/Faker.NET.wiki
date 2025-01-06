@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerHacker
@@ -9,3 +11,5 @@ public interface IFakerHacker
     public string Phrase();
     public string Verb();
 }
+
+```

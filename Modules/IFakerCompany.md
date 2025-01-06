@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerCompany
@@ -12,3 +14,5 @@ public interface IFakerCompany
     public string CatchPhraseNoun();
     public string Name();
 }
+
+```

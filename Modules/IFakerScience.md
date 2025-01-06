@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules
 {
     public interface IFakerScience
@@ -6,3 +8,5 @@ namespace Faker.NET.Interfaces.Modules
         public string Unit();
     }
 }
+
+```

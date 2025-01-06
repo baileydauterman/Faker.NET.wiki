@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerVehicle
@@ -12,3 +14,5 @@ public interface IFakerVehicle
     public string Vin();
     public string Vrm();
 }
+
+```

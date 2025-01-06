@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 /// <summary>
@@ -23,3 +25,5 @@ public interface IFakerLorem
 
     string Words(int min = 1, int max = 3);
 }
+
+```

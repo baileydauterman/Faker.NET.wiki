@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerBook
@@ -9,3 +11,5 @@ public interface IFakerBook
     public string Series();
     public string Title();
 }
+
+```

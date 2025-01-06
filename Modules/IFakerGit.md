@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -10,3 +12,5 @@ public interface IFakerGit
     public string CommitMessage();
     public string CommitSha(int length = 40);
 }
+
+```

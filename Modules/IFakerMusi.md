@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerMusic
@@ -7,3 +9,5 @@ public interface IFakerMusic
     public string Genre();
     public string SongName();
 }
+
+```

@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerFood
@@ -12,3 +14,5 @@ public interface IFakerFood
     public string Spice();
     public string Vegetable();
 }
+
+```

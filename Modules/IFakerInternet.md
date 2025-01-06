@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common;
 using Faker.NET.Common.Internet;
 
@@ -41,3 +43,5 @@ public interface IFakerInternet
 
     string Username(string? first = null, string? middle = null, string? last = null);
 }
+
+```

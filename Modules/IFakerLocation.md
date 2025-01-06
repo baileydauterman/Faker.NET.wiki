@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common.Location;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -23,3 +25,5 @@ public interface IFakerLocation
     public string TimeZone();
     public string ZipCode();
 }
+
+```

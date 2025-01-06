@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerDatabase
@@ -8,3 +10,5 @@ public interface IFakerDatabase
     public string MongodbObjectId();
     public string Type();
 }
+
+```

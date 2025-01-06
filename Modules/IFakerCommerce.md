@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerCommerce
@@ -11,3 +13,5 @@ public interface IFakerCommerce
     public string ProductMaterial();
     public string ProductName();
 }
+
+```

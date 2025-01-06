@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -15,3 +17,5 @@ public interface IFakerWord
     public string Words(uint min = 0, uint max = 100);
     public string Words(NumericRange<int> range);
 }
+
+```

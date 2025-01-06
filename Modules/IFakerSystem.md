@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common.System;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -17,3 +19,5 @@ public interface IFakerSystem
     public string NetworkInterface(NetworkInterfaceType? interfaceType = null, NetworkInterfaceSchema? interfaceSchema = null);
     public string Semver();
 }
+
+```

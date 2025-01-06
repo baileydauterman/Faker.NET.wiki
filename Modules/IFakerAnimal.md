@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerAnimal
@@ -19,3 +21,5 @@ public interface IFakerAnimal
     public string Snake();
     public string Type();
 }
+
+```

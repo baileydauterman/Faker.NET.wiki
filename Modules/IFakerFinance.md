@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerFinance
@@ -23,3 +25,5 @@ public interface IFakerFinance
     public string TransactionDescription(string cardNumber = "", string accountNumber = "");
     public string TransactionType();
 }
+
+```

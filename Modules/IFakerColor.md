@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common.Colors;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -16,3 +18,5 @@ public interface IFakerColor
     public Rgb Rgb(byte? redBase = null, byte? greenBase = null, byte? blueBase = null);
     public string Space();
 }
+
+```

@@ -1,3 +1,5 @@
+```csharp
+
 namespace Faker.NET.Interfaces.Modules;
 
 public interface IFakerDate
@@ -24,3 +26,5 @@ public interface IFakerDate
 
     public string Weekday(bool abbreviated = false, bool useCurrentFakerCulture = true);
 }
+
+```

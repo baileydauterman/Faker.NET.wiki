@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common.Airline;
 
 namespace Faker.NET.Modules.Interfaces;
@@ -18,3 +20,5 @@ public interface IFakerAirline
 
     public string Seat(AircraftType? aircraftType = null);
 }
+
+```

@@ -1,3 +1,5 @@
+```csharp
+
 using Faker.NET.Common;
 
 namespace Faker.NET.Interfaces.Modules;
@@ -19,3 +21,5 @@ public interface IFakerNumber
     public string RomanNumeral(int min = 0, int max = 3999);
     public string RomanNumeral(NumericRange<int> range);
 }
+
+```
