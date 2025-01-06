@@ -1,6 +1,6 @@
 # CsvFaker
 
-## Using `CsvMapAttribute`
+## Using `FakerAttribute`s
 
 `CsvMapAttribute` Properties:
 - DisplayName - This will be the header of the field when generating the csv
