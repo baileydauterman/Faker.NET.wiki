@@ -9,15 +9,16 @@ Inside of the static `Faker` class you control what type of fake data will be cr
 The static `Faker` class uses the `IFakerInstance` under the hood. This can be overridden with pre-defined locales to include:
 
 ```csharp
-    public enum FakerLocale
-    {
-        English,
-        Arabic,
-        French,
-        Russian,
-        Mandarin,
-        German,
-    }
+public enum FakerLocale
+{
+    Unknown,
+    English,
+    Arabic,
+    French,
+    Russian,
+    Mandarin,
+    German,
+}
 ```
 or you can create your own custom `IFakerInstance` by extending the `IFakerInstance` interface found under `Faker.NET.Interfaces`.
 
