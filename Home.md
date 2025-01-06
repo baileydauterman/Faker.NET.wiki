@@ -43,6 +43,6 @@ using Faker.NET;
 var enInstance = FakerLocaleFactory.Create(FakerLocale.English);
 var ruInstance = FakerLocaleFactory.Create(FakerLocale.Russian);
 
-enInstance.Name.First;
-ruInstance.Name.First;
+enInstance.Person.FirstName();
+ruInstance.Person.FirstName();
 ```
