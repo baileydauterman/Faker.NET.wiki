@@ -1,20 +1,28 @@
 The `IFakerInstance` is the backbone of `Faker.NET` infrastructure. This provides the static entry point into the application with 6 properties that make up the fake data generation:
 
 ```csharp
-public interface IFakerInstance
-{
-    IFakerComputer Computer { get; }
+ public interface IFakerLocaleInstance
+ {
+     IFakerAirline Airline { get; }
 
-    IFakerName Name { get; }
+     IFakerColor Color { get; }
 
-    IFakerLocation Location { get; }
+     IFakerCommerce Commerce { get; }
 
-    IFakerLorem Lorem { get; }
+     IFakerDate Date { get; }
 
-    IFakerUser User { get; }
+     IFakerInternet Internet { get; }
 
-    IFakerPhoneNumber PhoneNumber { get; }
+     IFakerLocation Location { get; }
 
-    CultureInfo Culture { get; }
+     IFakerLorem Lorem { get; }
+
+     IFakerPerson Person { get; }
+
+     IFakerPhone PhoneNumber { get; }
+
+     IFakerWord Word { get; }
+
+     CultureInfo Culture { get; }
 }
 ```
