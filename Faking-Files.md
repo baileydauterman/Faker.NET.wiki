@@ -16,32 +16,14 @@ public IEnumerable<string> GenerateTypeCsv()
 
 public class FakeClass
 {
-    [CsvMap(DisplayName = "name", Property = typeof(IFakerName), Field = "First")]
+    [FakerPersonFirstName]
     public string Name { get; set; } = string.Empty;
 
-    [CsvMap(DisplayName = "last", Property = typeof(IFakerName), Field = "Last")]
+    [FakerPersonLastName]
     public string Last { get; set; } = string.Empty;
 
-    [CsvMap(DisplayName = "ip_address", Property = typeof(IFakerComputer), Field = "IPv4Address")]
+    [FakerInternetIPv4]
     public string IPAddress { get; set; } = string.Empty;
-}
-```
-
-## Using a Class instance
-
-```csharp
-public IEnumerable<string> GenerateTypeByInstanceCsv()
-{
-    var classInstance = new NoAttrInteropClass();
-    var csvFaker = new CsvFaker().Iterations(100)
-    return csvFaker.Generate(classInstance);
-}
-
-public class NoAttrInteropClass : IMyClass
-{
-    public string Name { get => Faker.Name.First; set => throw new NotImplementedException(); }
-    public string Last { get => Faker.Name.Last; set => throw new NotImplementedException(); }
-    public string IPAddress { get => Faker.Computer.IPv4Address; set => throw new NotImplementedException(); }
 }
 ```
 
@@ -51,7 +33,7 @@ Json file faking takes in a type of `<T>` and `Fun<T>` that will create the fake
 
 ```csharp
 new JsonFaker()
-    .AddField<KeyValuePair<string, object>>(() => CreateNameNode("name", Faker.Name.First))
+    .AddField<KeyValuePair<string, object>>(() => CreateNameNode("name", Faker.Person.FirstName()))
     .AddField<SomeValue>(SomeValue.SetTestValues)
     .AddField<AnotherValue>(AnotherValue.SetTestValues)
     .AddField<DoubleNested>(DoubleNested.SetTestValues);
